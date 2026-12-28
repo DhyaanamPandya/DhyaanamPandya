@@ -1,7 +1,7 @@
 <h1 align="center">Dhyaanam Pandya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Dhyaanam!+%3A%29;freelance+digital+product+owner;from+idea+to+launch+and+beyond" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Dhyaanam!+%3A%29;ChemE+%40+UWO;Pharmaceutical+AI+Implementation+Researcher;Learning+how+to+code+and+make+cool+things+%3AD" alt="Typing animation" />
 </p>
 
 <hr>
