@@ -8,19 +8,13 @@
 
 ## 🔮 about me
 
-- 📍 based in the Greater Toronto Area, Ontario
-- 🧭 **freelance digital product owner**
-- 🛠️ 8–10 years running projects across web apps, websites, ecommerce, and mobile apps
-- 🎨 UI/UX and wireframing
-- 📈 SEO, marketing, and ongoing maintenance
-- 🌱 learning to code and DevOps
+- 🎓 ChemE @ UWO
+- 💻 Pharmaceutical AI Implementation Researcher 
+- 🌱 Learning how to code and make cool things :D
 
-## 🧩 how I work
+## 🚀 My Journey 
 
-**idea → architecture → PRD/BRD → task breakdown → build → launch → maintain**
-
-I own the product end to end: scoping, requirements, delivery coordination, and what happens after launch.
-
+hack the north → Volunteer, Spent too long on fixing ID Cards → hacker, EclipseHacks → Organizer, HackWestern → hacker, Built a talking finance Squirrel (CanadaLife Stream Finalist), UoftHacks → Hacker (Upcoming!)
 ## 📊 stats
 
 <p align="center">
@@ -35,6 +29,6 @@ I own the product end to end: scoping, requirements, delivery coordination, and 
 ## 📫 let's connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhyaanam-pandya-9393bb2a1/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:dhyanaampandya@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/dhyaanam-pandya-9393bb2a1/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dpandy7@uwo.ca"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
