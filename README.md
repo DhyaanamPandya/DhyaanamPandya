@@ -12,7 +12,7 @@
 
 ## 🚀 My Journey
 
-[hack the north](https://hackthenorth.com) → Volunteer, Spent too long on fixing ID Cards → hacker, EclipseHacks → Organizer, [HackWestern](https://hackwestern.com) → hacker, Built a talking finance Squirrel (CanadaLife Stream Finalist), [UoftHacks](https://uofthacks.com) → Hacker (Upcoming!)
+[hack the north](https://hackthenorth.com) → Volunteer, Spent too long fixing ID Cards → hacker, EclipseHacks → Organizer, [HackWestern](https://hackwestern.com) → hacker, Built a talking finance Squirrel (CanadaLife Stream Finalist), [UoftHacks](https://uofthacks.com) → Hacker (Upcoming!)
 
 ## 📊 stats
 
